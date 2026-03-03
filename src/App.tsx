@@ -409,11 +409,7 @@ export default function ImpostorGame() {
               ))}
               {players.length === 0 && <div className="text-center py-12 text-gray-400"><Users size={48} className="mx-auto mb-3 opacity-30" /><p>Agrega jugadores para comenzar</p></div>}
             </div>
-            {recentImpostorsRef.current.length > 0 && (
-              <div className="mt-4 p-3 bg-orange-50 border border-orange-200 rounded-xl">
-                <p className="text-sm text-orange-700 text-center">🚫 Bloqueados: <strong>{recentImpostorsRef.current.join(' y ')}</strong></p>
-              </div>
-            )}
+
           </div>
         </div>
       </div>
@@ -625,11 +621,7 @@ export default function ImpostorGame() {
             <p className="text-gray-600 mb-2">La palabra secreta era:</p>
             <p className="text-3xl font-black text-purple-700">{selectedWord}</p>
           </div>
-          {recentImpostorsRef.current.length > 0 && (
-            <div className="mb-6 p-4 bg-orange-50 border border-orange-200 rounded-xl">
-              <p className="text-sm text-orange-700">🚫 Bloqueados próximas 2 rondas: <strong>{recentImpostorsRef.current.join(' y ')}</strong></p>
-            </div>
-          )}
+
           <button onClick={resetGame} className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-10 py-4 rounded-xl font-bold text-lg hover:shadow-2xl transition flex items-center justify-center gap-3 mx-auto transform hover:scale-105 active:scale-95">
             <RotateCcw size={24} /> Nueva Ronda
           </button>
